@@ -4,34 +4,57 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Volunteer Shift Board — practice build</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Figtree:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip" href="#board">Skip to shifts</a>
     <div class="banner">PRACTICE BUILD, NOT A SUBMISSION. Hack Devengers 3.0 does not allow substantially pre-built projects.</div>
-    <header class="top">
-      <div>
-        <p class="kicker">Community drive · January 2027</p>
-        <h1>Volunteer Shift Board</h1>
-        <p class="lede">See open shifts, remaining slots, and who already signed up. Claim a place or cancel if plans change.</p>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">Community drive · January 2027</p>
+          <h1>Volunteer Shift Board</h1>
+          <p class="lede">See open shifts, remaining slots, and who already signed up. Claim a place or cancel if plans change.</p>
+        </div>
+        <div class="hero-actions">
+          <p class="demo-chip">GitHub Pages demo</p>
+          <button type="button" id="resetBtn" class="ghost">Reset demo data</button>
+        </div>
       </div>
-      <button type="button" id="resetBtn" class="ghost">Reset demo data</button>
     </header>
 
-    <section class="toolbar">
-      <label>Your name <input id="volunteer" maxlength="60" placeholder="Demo Volunteer" /></label>
-      <label>Day
+    <section class="toolbar" aria-label="Find and join a shift">
+      <label class="field field-name">
+        <span>Your name</span>
+        <input id="volunteer" maxlength="60" placeholder="Enter your name" autocomplete="name" />
+      </label>
+      <label class="field">
+        <span>Day</span>
         <select id="day"><option value="">All days</option></select>
       </label>
-      <label>Role
+      <label class="field">
+        <span>Role</span>
         <select id="role"><option value="">All roles</option></select>
       </label>
       <p id="count" class="count"></p>
     </section>
 
-    <main>
-      <div id="list" class="cards"></div>
+    <main id="board">
       <p id="msg" class="msg" role="status"></p>
+      <div id="list" class="cards"></div>
     </main>
+
+    <footer class="foot">
+      <p>Filter by day or role, sign up with your name, then cancel if plans change. Reset restores the seeded weekend drive.</p>
+    </footer>
+
     <script src="./static-api.js"></script>
     <script src="app.js"></script>
   </body>
