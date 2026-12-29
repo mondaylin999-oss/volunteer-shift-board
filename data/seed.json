@@ -1,0 +1,59 @@
+{
+  "shifts": [
+    {
+      "id": "s1",
+      "title": "Food bank morning packing",
+      "day": "Saturday",
+      "date": "2027-01-09",
+      "time": "08:00–11:00",
+      "role": "Packing",
+      "location": "Community hall kitchen",
+      "slots": 6,
+      "signups": ["Asha R.", "Ben K."]
+    },
+    {
+      "id": "s2",
+      "title": "Neighbourhood meal distribution",
+      "day": "Saturday",
+      "date": "2027-01-09",
+      "time": "12:00–15:00",
+      "role": "Distribution",
+      "location": "Township square stall",
+      "slots": 4,
+      "signups": ["Priya S."]
+    },
+    {
+      "id": "s3",
+      "title": "Park cleanup crew",
+      "day": "Sunday",
+      "date": "2027-01-10",
+      "time": "09:00–12:00",
+      "role": "Cleanup",
+      "location": "Lakeview park gate",
+      "slots": 8,
+      "signups": ["Noah L.", "Meera D.", "Jonah P."]
+    },
+    {
+      "id": "s4",
+      "title": "After-school tutoring desk",
+      "day": "Wednesday",
+      "date": "2027-01-13",
+      "time": "16:00–18:00",
+      "role": "Tutoring",
+      "location": "Library room 2",
+      "slots": 3,
+      "signups": ["Asha R.", "Priya S.", "Ben K."]
+    },
+    {
+      "id": "s5",
+      "title": "Welcome table and check-in",
+      "day": "Saturday",
+      "date": "2027-01-09",
+      "time": "07:30–10:30",
+      "role": "Welcome",
+      "location": "Community hall lobby",
+      "slots": 2,
+      "signups": []
+    }
+  ]
+}
